@@ -1,14 +1,21 @@
 # Financial Risk Analytics
 
-AI-assisted starter prototype for learning; not a completed independent project.
+## Objective
+Historical VaR, expected shortfall and rolling out-of-sample exceedances.
 
-Historical VaR and expected shortfall.
+## Method
+Loss L=−return. VaR is an empirical quantile; ES averages the worst tail with fractional boundary weight.
 
-## Run
+## Run from repository root
 ```sh
-python main.py
+python projects/risk-analytics/model.py
 ```
 
+## Validation
+Run the repository test suite (`python -m pytest -q`) and C++ checks as applicable.
+
+## Limitations
+Historical scenarios are not forecasts; small samples produce unstable tails.
+
 ## Next steps
-Add edge-case tests, explain the mathematics and complexity, document measured results and limitations.
-Compare historical and parametric VaR; validate quantile convention.
+Extend the model, document experiments and independently verify results before presenting this as completed personal work.

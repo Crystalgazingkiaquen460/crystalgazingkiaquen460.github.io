@@ -1,14 +1,21 @@
 # Portfolio Optimisation
 
-AI-assisted starter prototype for learning; not a completed independent project.
+## Objective
+Long-only minimum variance allocation using constrained optimisation.
 
-Long-only minimum variance search.
+## Method
+Minimise wᵀΣw subject to sum(w)=1 and w≥0.
 
-## Run
+## Run from repository root
 ```sh
-python main.py
+python projects/portfolio-optimisation/model.py
 ```
 
+## Validation
+Run the repository test suite (`python -m pytest -q`) and C++ checks as applicable.
+
+## Limitations
+Covariance is assumed known; no transaction costs or estimation uncertainty.
+
 ## Next steps
-Add edge-case tests, explain the mathematics and complexity, document measured results and limitations.
-Extend to multiple assets and compare against a constrained solver.
+Extend the model, document experiments and independently verify results before presenting this as completed personal work.

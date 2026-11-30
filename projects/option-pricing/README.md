@@ -1,14 +1,21 @@
-# Monte Carlo Option Pricing
+# Derivatives Pricing Engine
 
-AI-assisted starter prototype for learning; not a completed independent project.
+## Objective
+Black–Scholes benchmark and seeded risk-neutral Monte Carlo with confidence intervals.
 
-European call pricing and Black–Scholes comparison.
+## Method
+Risk-neutral terminal price: S(T)=S(0) exp((r−σ²/2)T+σ√T Z). Discount the call payoff.
 
-## Run
+## Run from repository root
 ```sh
-python main.py
+python projects/option-pricing/model.py
 ```
 
+## Validation
+Run the repository test suite (`python -m pytest -q`) and C++ checks as applicable.
+
+## Limitations
+European calls only; constant volatility and rates.
+
 ## Next steps
-Add edge-case tests, explain the mathematics and complexity, document measured results and limitations.
-Add confidence intervals, parameter validation and convergence plots.
+Extend the model, document experiments and independently verify results before presenting this as completed personal work.

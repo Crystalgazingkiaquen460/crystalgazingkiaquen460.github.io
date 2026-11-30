@@ -1,14 +1,21 @@
-# PageRank Algorithm
+# PageRank & Graph Analytics
 
-AI-assisted starter prototype for learning; not a completed independent project.
+## Objective
+Power iteration on directed graphs, including dangling nodes.
 
-Graph ranking using power iteration.
+## Method
+Stationary distribution: p = d Pᵀp + (1−d)u.
 
-## Run
+## Run from repository root
 ```sh
-python main.py
+python projects/pagerank/model.py
 ```
 
+## Validation
+Run the repository test suite (`python -m pytest -q`) and C++ checks as applicable.
+
+## Limitations
+Dense matrices limit scalability; damping must be between zero and one.
+
 ## Next steps
-Add edge-case tests, explain the mathematics and complexity, document measured results and limitations.
-Compare against NetworkX and test larger graphs.
+Extend the model, document experiments and independently verify results before presenting this as completed personal work.

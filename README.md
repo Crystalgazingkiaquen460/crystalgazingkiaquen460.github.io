@@ -1,7 +1,25 @@
-# Quantitative Engineering Portfolio
+# Quantitative Finance & Engineering
 
-AI-assisted starter projects, intended for learning and extension.
+A collection of six educational reference implementations for independent study and extension. Not production trading software.
 
-Open index.html locally. To publish, create a GitHub repository named USERNAME.github.io, upload the contents of this folder to its root, and enable Pages from main / root in Settings → Pages. Replace USERNAME with your actual GitHub username.
+## Projects
+- [PageRank & Graph Analytics](projects/pagerank/README.md) — Power iteration on directed graphs, including dangling nodes.
+- [Derivatives Pricing Engine](projects/option-pricing/README.md) — Black–Scholes benchmark and seeded risk-neutral Monte Carlo with confidence intervals.
+- [Limit Order Book & Matching Engine](projects/order-book/README.md) — Price-time priority, partial fills, cancellation and integer tick prices.
+- [Portfolio Optimisation](projects/portfolio-optimisation/README.md) — Long-only minimum variance allocation using constrained optimisation.
+- [Financial Risk Analytics](projects/risk-analytics/README.md) — Historical VaR, expected shortfall and rolling out-of-sample exceedances.
+- [PDE Option Pricing Solver](projects/pde-pricing/README.md) — Implicit finite differences for the Black–Scholes PDE with tridiagonal solves.
 
-Python examples use the standard library; C++ requires a C++17 compiler. Each project has a README and a smoke test. Do not present these as independently completed work until you have studied, extended and validated them.
+## Setup
+```sh
+python -m pip install -r requirements.txt
+python -m pytest -q
+g++ -std=c++17 -Wall -Wextra -Werror projects/order-book/main.cpp -o order-book
+./order-book
+```
+
+## Provenance
+These reference implementations were generated with assistance for learning. Review, extend and document your own contributions before claiming authorship.
+
+## Reproducible experiments
+Run `python experiments.py` to regenerate [numerical results](RESULTS.md). Inputs are synthetic.

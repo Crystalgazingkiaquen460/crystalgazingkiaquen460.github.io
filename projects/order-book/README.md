@@ -1,14 +1,21 @@
-# Limit Order Book
+# Limit Order Book & Matching Engine
 
-AI-assisted starter prototype for learning; not a completed independent project.
+## Objective
+Price-time priority, partial fills, cancellation and integer tick prices.
 
-Price-time priority matching simulation.
+## Method
+Orders cross when bid ≥ ask; execute at resting price, then consume FIFO at that price.
 
-## Run
+## Run from repository root
 ```sh
-g++ -std=c++17 main.cpp -o demo && ./demo
+g++ -std=c++17 -Wall -Wextra projects/order-book/main.cpp -o order-book && ./order-book
 ```
 
+## Validation
+Run the repository test suite (`python -m pytest -q`) and C++ checks as applicable.
+
+## Limitations
+Single-threaded simulation; no exchange connectivity or persistence.
+
 ## Next steps
-Add edge-case tests, explain the mathematics and complexity, document measured results and limitations.
-Implement cancellation, input validation and benchmarks.
+Extend the model, document experiments and independently verify results before presenting this as completed personal work.
