@@ -23,3 +23,9 @@ These reference implementations were generated with assistance for learning. Rev
 
 ## Reproducible experiments
 Run `python experiments.py` to regenerate [numerical results](RESULTS.md). Inputs are synthetic.
+
+## V4 extensions
+
+Open [the browser laboratory](lab.html) for six interactive demonstrations. Extended Python implementations are in each project’s `advanced.py`; the C++ replay engine is in `projects/order-book/replay.cpp`. These are educational reference implementations for ongoing study, not production trading systems.
+
+Run `python -m pytest -q` from the root. See individual project notes for examples and limitations.

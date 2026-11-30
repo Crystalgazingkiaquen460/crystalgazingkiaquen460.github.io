@@ -33,3 +33,7 @@ Analytical benchmark: 10.450584.
 | 80 | 10.374679 | 0.075904 |
 | 160 | 10.428509 | 0.022075 |
 | 320 | 10.443439 | 0.007145 |
+
+## V4 local verification
+
+27 Python tests passed; both C++ executables compiled with C++17, `-Wall -Wextra -Werror -O2` and passed their built-in checks. Browser demonstrations are separate implementations and have not undergone browser end-to-end testing. Earlier figures describe the original experiments, not the new extensions.
