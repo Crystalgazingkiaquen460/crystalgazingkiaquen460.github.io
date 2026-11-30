@@ -3,12 +3,12 @@
 A collection of six educational reference implementations for independent study and extension. Not production trading software.
 
 ## Projects
-- [PageRank & Graph Analytics](projects/pagerank/README.md) - Power iteration on directed graphs, including dangling nodes.
-- [Derivatives Pricing Engine](projects/option-pricing/README.md) - Black Scholes benchmark and seeded risk-neutral Monte Carlo with confidence intervals.
-- [Limit Order Book & Matching Engine](projects/order-book/README.md) - Price time priority, partial fills, cancellation and integer tick prices.
-- [Portfolio Optimisation](projects/portfolio-optimisation/README.md) - Long only minimum variance allocation using constrained optimisation.
-- [Financial Risk Analytics](projects/risk-analytics/README.md) - Historical VaR, expected shortfall and rolling out of sample exceedances.
-- [PDE Option Pricing Solver](projects/pde-pricing/README.md) - Implicit finite differences for the Black Scholes PDE with tridiagonal solves.
+- [PageRank & Graph Analytics](projects/pagerank/README.md) — Power iteration on directed graphs, including dangling nodes.
+- [Derivatives Pricing Engine](projects/option-pricing/README.md) — Black–Scholes benchmark and seeded risk-neutral Monte Carlo with confidence intervals.
+- [Limit Order Book & Matching Engine](projects/order-book/README.md) — Price-time priority, partial fills, cancellation and integer tick prices.
+- [Portfolio Optimisation](projects/portfolio-optimisation/README.md) — Long-only minimum variance allocation using constrained optimisation.
+- [Financial Risk Analytics](projects/risk-analytics/README.md) — Historical VaR, expected shortfall and rolling out-of-sample exceedances.
+- [PDE Option Pricing Solver](projects/pde-pricing/README.md) — Implicit finite differences for the Black–Scholes PDE with tridiagonal solves.
 
 ## Setup
 ```sh
