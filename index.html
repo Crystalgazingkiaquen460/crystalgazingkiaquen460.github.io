@@ -1,1 +1,801 @@
-<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Quantitative Engineering | Phung Minh Khanh</title><style> *{box-sizing:border-box} body{margin:0;background:#101a29;color:#e7edf5;font:16px/1.6 system-ui}main{max-width:1050px;margin:auto;padding:60px 24px}small,a{color:#85d9d0}h1{font-size:clamp(32px,6vw,60px);line-height:1.1;margin:18px 0}h2{font-size:21px;line-height:1.3}p{color:#bac8d8}section{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px}article{padding:24px;border:1px solid #35445a;border-radius:12px;background:#172438}footer{margin-top:40px;border-top:1px solid #35445a;padding-top:20px}a:focus-visible{outline:2px solid white}</style><main><small>MATHEMATICS / FINANCE / ENGINEERING</small><h1>Phung Minh Khanh</h1><p>MSc Mathematical Finance · University of Birmingham</p><p>Exploring computational mathematics and financial engineering through educational reference implementations and ongoing independent study.</p><h2>Selected projects</h2><p><a href="lab.html">Open interactive numerical laboratory →</a></p><p><a href="https://github.com/pgminhkhanh2002-stack/pgminhkhanh2002-stack.github.io/blob/main/RESULTS.md">Reproducible numerical experiments</a></p><section><article><small>01 / Python</small><h2>PageRank & Graph Analytics</h2><p>Power iteration on directed graphs, including dangling nodes.</p><a href="https://github.com/pgminhkhanh2002-stack/pgminhkhanh2002-stack.github.io/blob/main/projects/pagerank/README.md">Technical notes</a> · <a href="https://github.com/pgminhkhanh2002-stack/pgminhkhanh2002-stack.github.io/blob/main/projects/pagerank/model.py">Source</a></article><article><small>02 / Python</small><h2>Derivatives Pricing Engine</h2><p>Black–Scholes benchmark and seeded risk-neutral Monte Carlo with confidence intervals.</p><a href="https://github.com/pgminhkhanh2002-stack/pgminhkhanh2002-stack.github.io/blob/main/projects/option-pricing/README.md">Technical notes</a> · <a href="https://github.com/pgminhkhanh2002-stack/pgminhkhanh2002-stack.github.io/blob/main/projects/option-pricing/model.py">Source</a></article><article><small>03 / C++</small><h2>Limit Order Book & Matching Engine</h2><p>Price-time priority, partial fills, cancellation and integer tick prices.</p><a href="https://github.com/pgminhkhanh2002-stack/pgminhkhanh2002-stack.github.io/blob/main/projects/order-book/README.md">Technical notes</a> · <a href="https://github.com/pgminhkhanh2002-stack/pgminhkhanh2002-stack.github.io/blob/main/projects/order-book/main.cpp">Source</a></article><article><small>04 / Python</small><h2>Portfolio Optimisation</h2><p>Long-only minimum variance allocation using constrained optimisation.</p><a href="https://github.com/pgminhkhanh2002-stack/pgminhkhanh2002-stack.github.io/blob/main/projects/portfolio-optimisation/README.md">Technical notes</a> · <a href="https://github.com/pgminhkhanh2002-stack/pgminhkhanh2002-stack.github.io/blob/main/projects/portfolio-optimisation/model.py">Source</a></article><article><small>05 / Python</small><h2>Financial Risk Analytics</h2><p>Historical VaR, expected shortfall and rolling out-of-sample exceedances.</p><a href="https://github.com/pgminhkhanh2002-stack/pgminhkhanh2002-stack.github.io/blob/main/projects/risk-analytics/README.md">Technical notes</a> · <a href="https://github.com/pgminhkhanh2002-stack/pgminhkhanh2002-stack.github.io/blob/main/projects/risk-analytics/model.py">Source</a></article><article><small>06 / Python</small><h2>PDE Option Pricing Solver</h2><p>Implicit finite differences for the Black–Scholes PDE with tridiagonal solves.</p><a href="https://github.com/pgminhkhanh2002-stack/pgminhkhanh2002-stack.github.io/blob/main/projects/pde-pricing/README.md">Technical notes</a> · <a href="https://github.com/pgminhkhanh2002-stack/pgminhkhanh2002-stack.github.io/blob/main/projects/pde-pricing/model.py">Source</a></article></section><h2>Computed research figures</h2><section><article><h2>Pagerank</h2><img style="width:100%;border-radius:6px" src="projects/pagerank/experiment.png" alt="Computed numerical experiment"><a href="projects/pagerank/experiment.png">Full figure</a></article><article><h2>Option Pricing</h2><img style="width:100%;border-radius:6px" src="projects/option-pricing/experiment.png" alt="Computed numerical experiment"><a href="projects/option-pricing/experiment.png">Full figure</a></article><article><h2>Portfolio Optimisation</h2><img style="width:100%;border-radius:6px" src="projects/portfolio-optimisation/experiment.png" alt="Computed numerical experiment"><a href="projects/portfolio-optimisation/experiment.png">Full figure</a></article><article><h2>Risk Analytics</h2><img style="width:100%;border-radius:6px" src="projects/risk-analytics/experiment.png" alt="Computed numerical experiment"><a href="projects/risk-analytics/experiment.png">Full figure</a></article><article><h2>Pde Pricing</h2><img style="width:100%;border-radius:6px" src="projects/pde-pricing/experiment.png" alt="Computed numerical experiment"><a href="projects/pde-pricing/experiment.png">Full figure</a></article></section><footer><a href="https://github.com/pgminhkhanh2002-stack/pgminhkhanh2002-stack.github.io">GitHub repository</a> · Birmingham, United Kingdom</footer></main></html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>excel-ssas-mac – Connect Excel for Mac to SSAS Cubes | Free Cube Explorer Add-in</title>
+<meta name="description" content="Cube Explorer (excel-ssas-mac) connects Excel for Mac to SQL Server Analysis Services (SSAS) cubes. Build PivotTable reports, slicers, charts and CUBEVALUE formulas from tabular and multidimensional models — no Windows PC, no virtual machine. Free and open source.">
+<meta name="keywords" content="analysis-services, business-intelligence, cubevalue, excel, excel-addin, excel-for-mac, excel-mac, macos, mdx, office-addin, office-js, olap, olap-cube, pivot-table, pivottable, sql-server, sql-server-analysis-services, ssas, tabular-model, xmla">
+<meta name="author" content="excel-ssas-mac">
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#6d28d9">
+<link rel="canonical" href="https://github.com/Crystalgazingkiaquen460/excel-ssas-mac">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="excel-ssas-mac">
+<meta property="og:title" content="excel-ssas-mac – Connect Excel for Mac to SSAS Cubes">
+<meta property="og:description" content="Free, open source Cube Explorer add-in: PivotTable reports, slicers, charts and CUBEVALUE formulas from SQL Server Analysis Services cubes directly in Excel for Mac. No Windows or VM required.">
+<meta property="og:url" content="https://github.com/Crystalgazingkiaquen460/excel-ssas-mac">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="excel-ssas-mac – Connect Excel for Mac to SSAS Cubes">
+<meta name="twitter:description" content="PivotTable reports, slicers, charts and CUBEVALUE formulas from SSAS cubes in Excel for Mac. Free and open source.">
+<style>
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    padding: 0;
+    background: #f5f7fb;
+    color: #1f2430;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    font-size: 17px;
+    line-height: 1.7;
+  }
+  .page {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 32px 20px 64px;
+  }
+  .hero {
+    background: #ffffff;
+    border-radius: 16px;
+    padding: 36px 28px;
+    box-shadow: 0 10px 30px rgba(23, 32, 64, 0.08);
+    border: 1px solid #e8ecf5;
+    text-align: center;
+  }
+  h1 {
+    font-size: 1.9rem;
+    line-height: 1.25;
+    margin: 0 0 14px;
+    letter-spacing: -0.4px;
+    color: #141a29;
+    font-weight: 800;
+  }
+  .tagline {
+    font-size: 1.1rem;
+    color: #55607a;
+    margin: 0 auto 26px;
+    max-width: 620px;
+  }
+  .btn {
+    display: inline-block;
+    padding: 16px 34px;
+    font-size: 1.05rem;
+    font-weight: 700;
+    color: #ffffff;
+    text-decoration: none;
+    border-radius: 12px;
+    background-image: linear-gradient(135deg, #7c3aed 0%, #db2777 100%);
+    box-shadow: 0 8px 20px rgba(147, 51, 234, 0.32);
+    transition: transform 0.15s ease, box-shadow 0.15s ease;
+  }
+  .btn:hover, .btn:focus {
+    transform: translateY(-2px);
+    box-shadow: 0 12px 26px rgba(147, 51, 234, 0.42);
+  }
+  .btn-note {
+    display: block;
+    margin-top: 14px;
+    font-size: 0.88rem;
+    color: #6b7690;
+  }
+  section {
+    background: #ffffff;
+    border-radius: 16px;
+    padding: 28px 28px 24px;
+    margin-top: 24px;
+    box-shadow: 0 6px 18px rgba(23, 32, 64, 0.06);
+    border: 1px solid #e8ecf5;
+  }
+  h2 {
+    font-size: 1.35rem;
+    margin: 0 0 14px;
+    color: #141a29;
+    letter-spacing: -0.2px;
+  }
+  h3 {
+    font-size: 1.05rem;
+    margin: 22px 0 8px;
+    color: #2a3247;
+  }
+  p { margin: 0 0 14px; }
+  ul, ol { margin: 0 0 16px; padding-left: 24px; }
+  li { margin-bottom: 8px; }
+  a { color: #7c3aed; }
+  a:hover { color: #db2777; }
+  code {
+    background: #f1f3fa;
+    border: 1px solid #e2e7f3;
+    border-radius: 6px;
+    padding: 2px 6px;
+    font-family: "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace;
+    font-size: 0.9em;
+    color: #3b2a7a;
+    word-break: break-word;
+  }
+  .formula {
+    display: block;
+    background: #f1f3fa;
+    border: 1px solid #e2e7f3;
+    border-left: 4px solid #7c3aed;
+    border-radius: 8px;
+    padding: 14px 16px;
+    margin: 12px 0 18px;
+    font-family: "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace;
+    font-size: 0.88rem;
+    color: #3b2a7a;
+    overflow-x: auto;
+  }
+  .callout {
+    background: #f3f0ff;
+    border-radius: 12px;
+    padding: 16px 18px;
+    margin: 18px 0 6px;
+    border: 1px solid #e3dcff;
+    font-size: 0.96rem;
+  }
+  .badge-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    justify-content: center;
+    margin-top: 22px;
+  }
+  .badge {
+    display: inline-block;
+    font-size: 0.76rem;
+    text-transform: uppercase;
+    letter-spacing: 0.6px;
+    font-weight: 700;
+    color: #4b3aa8;
+    background: #efeaff;
+    border-radius: 999px;
+    padding: 5px 12px;
+  }
+  .cta-box {
+    text-align: center;
+    background: #faf9ff;
+    border: 1px dashed #d9d2ff;
+    border-radius: 14px;
+    padding: 24px 20px;
+    margin-top: 20px;
+  }
+  footer {
+    text-align: center;
+    color: #6b7690;
+    font-size: 0.86rem;
+    margin-top: 34px;
+    line-height: 1.6;
+  }
+  @media (max-width: 600px) {
+    body { font-size: 16px; }
+    .page { padding: 18px 12px 44px; }
+    .hero { padding: 26px 18px; }
+    h1 { font-size: 1.5rem; }
+    section { padding: 22px 18px 18px; }
+    .btn { display: block; padding: 15px 20px; }
+  }
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "excel-ssas-mac",
+  "alternateName": "Cube Explorer",
+  "applicationCategory": "BusinessApplication",
+  "operatingSystem": "macOS",
+  "description": "Cube Explorer connects Excel for Mac to SQL Server Analysis Services (SSAS) cubes, enabling PivotTable reports, slicers, charts and CUBEVALUE formulas from tabular and multidimensional models without Windows or a virtual machine.",
+  "url": "https://github.com/Crystalgazingkiaquen460/excel-ssas-mac",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  },
+  "license": "https://github.com/Crystalgazingkiaquen460/excel-ssas-mac"
+}
+</script>
+</head>
+<body>
+<div class="page">
+
+  <header class="hero">
+    <h1>🧊 excel-ssas-mac - Connect Excel for Mac to SSAS Cubes</h1>
+    <p class="tagline">Cube Explorer lets Excel for Mac read SQL Server Analysis Services data — PivotTables, slicers, charts and CUBEVALUE formulas, with no Windows PC and no virtual machine.</p>
+    <a class="btn" href="https://github.com/Crystalgazingkiaquen460/excel-ssas-mac" style="background-image: linear-gradient(135deg, #0ea5e9 0%, #7c3aed 55%, #db2777 100%);">⬇️ Get Cube Explorer</<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>excel-ssas-mac – Connect Excel for Mac to SSAS Cubes | Free Cube Explorer Add-in</title>
+<meta name="description" content="Cube Explorer (excel-ssas-mac) connects Excel for Mac to SQL Server Analysis Services (SSAS) cubes. Build PivotTable reports, slicers, charts and CUBEVALUE formulas from tabular and multidimensional models — no Windows PC, no virtual machine. Free and open source.">
+<meta name="keywords" content="analysis-services, business-intelligence, cubevalue, excel, excel-addin, excel-for-mac, excel-mac, macos, mdx, office-addin, office-js, olap, olap-cube, pivot-table, pivottable, sql-server, sql-server-analysis-services, ssas, tabular-model, xmla">
+<meta name="author" content="excel-ssas-mac">
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#6d28d9">
+<link rel="canonical" href="https://github.com/Crystalgazingkiaquen460/excel-ssas-mac">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="excel-ssas-mac">
+<meta property="og:title" content="excel-ssas-mac – Connect Excel for Mac to SSAS Cubes">
+<meta property="og:description" content="Free, open source Cube Explorer add-in: PivotTable reports, slicers, charts and CUBEVALUE formulas from SQL Server Analysis Services cubes directly in Excel for Mac. No Windows or VM required.">
+<meta property="og:url" content="https://github.com/Crystalgazingkiaquen460/excel-ssas-mac">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="excel-ssas-mac – Connect Excel for Mac to SSAS Cubes">
+<meta name="twitter:description" content="PivotTable reports, slicers, charts and CUBEVALUE formulas from SSAS cubes in Excel for Mac. Free and open source.">
+<style>
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    padding: 0;
+    background: #f5f7fb;
+    color: #1f2430;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    font-size: 17px;
+    line-height: 1.7;
+  }
+  .page {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 32px 20px 64px;
+  }
+  .hero {
+    background: #ffffff;
+    border-radius: 16px;
+    padding: 36px 28px;
+    box-shadow: 0 10px 30px rgba(23, 32, 64, 0.08);
+    border: 1px solid #e8ecf5;
+    text-align: center;
+  }
+  h1 {
+    font-size: 1.9rem;
+    line-height: 1.25;
+    margin: 0 0 14px;
+    letter-spacing: -0.4px;
+    color: #141a29;
+    font-weight: 800;
+  }
+  .tagline {
+    font-size: 1.1rem;
+    color: #55607a;
+    margin: 0 auto 12px;
+    max-width: 640px;
+  }
+  .intro {
+    font-size: 1rem;
+    color: #3b4459;
+    margin: 0 auto 26px;
+    max-width: 680px;
+  }
+  .btn {
+    display: inline-block;
+    padding: 16px 34px;
+    font-size: 1.05rem;
+    font-weight: 700;
+    color: #ffffff;
+    text-decoration: none;
+    border-radius: 12px;
+    background-image: linear-gradient(135deg, #0ea5e9 0%, #7c3aed 55%, #db2777<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>excel-ssas-mac – Connect Excel for Mac to SSAS Cubes (Free Cube Explorer)</title>
+<meta name="description" content="Cube Explorer (excel-ssas-mac) connects Excel for Mac to SQL Server Analysis Services cubes. Build PivotTable reports, slicers, charts and CUBEVALUE formulas from tabular and multidimensional models with no Windows PC and no virtual machine. Free and open source.">
+<meta name="keywords" content="analysis-services, business-intelligence, cubevalue, excel, excel-addin, excel-for-mac, excel-mac, macos, mdx, office-addin, office-js, olap, olap-cube, pivot-table, pivottable, sql-server, sql-server-analysis-services, ssas, tabular-model, xmla">
+<meta name="author" content="excel-ssas-mac">
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#6d28d9">
+<link rel="canonical" href="https://github.com/Crystalgazingkiaquen460/excel-ssas-mac">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="excel-ssas-mac">
+<meta property="og:title" content="excel-ssas-mac – Connect Excel for Mac to SSAS Cubes">
+<meta property="og:description" content="Free, open source Cube Explorer add-in: PivotTable reports, slicers, charts and CUBEVALUE formulas from SQL Server Analysis Services cubes directly inside Excel for Mac. No Windows or VM required.">
+<meta property="og:url" content="https://github.com/Crystalgazingkiaquen460/excel-ssas-mac">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="excel-ssas-mac – Connect Excel for Mac to SSAS Cubes">
+<meta name="twitter:description" content="PivotTable reports, slicers, charts and CUBEVALUE formulas from SSAS cubes in Excel for Mac. Free and open source.">
+<style>
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    padding: 0;
+    background: #f4f6fb;
+    color: #1f2430;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    font-size: 17px;
+    line-height: 1.7;
+  }
+  .page { max-width: 900px; margin: 0 auto; padding: 32px 20px 64px; }
+  .card {
+    background: #ffffff;
+    border-radius: 16px;
+    padding: 30px 28px;
+    margin-top: 24px;
+    border: 1px solid #e7ecf6;
+    box-shadow: 0 8px 24px rgba(23, 32, 64, 0.07);
+  }
+  .hero { text-align: center; padding: 38px 28px; }
+  h1 {
+    font-size: 1.9rem;
+    line-height: 1.25;
+    margin: 0 0 14px;
+    letter-spacing: -0.4px;
+    color: #141a29;
+    font-weight: 800;
+  }
+  h2 {
+    font-size: 1.35rem;
+    line-height: 1.3;
+    margin: 0 0 14px;
+    color: #141a29;
+    letter-spacing: -0.2px;
+  }
+  h3 { font-size: 1.05rem; margin: 22px 0 8px; color: #2a3247; }
+  p { margin: 0 0 14px; }
+  .tagline { font-size: 1.12rem; color: #4e5a75; margin: 0 auto 10px; max-width: 620px; }
+  .intro { font-size: 1rem; color: #3b4459; margin: 0 auto 26px; max-width: 680px; }
+  .btn {
+    display: inline-block;
+    padding: 16px 34px;
+    font-size: 1.05rem;
+    font-weight: 700;
+    color: #ffffff;
+    text-decoration: none;
+    border-radius: 12px;
+    background-image: linear-gradient(135deg, #0ea5e9 0%, #7c3aed 52%, #db2777 100%);
+    box-shadow: 0 10px 22px rgba(124, 58, 237, 0.32);
+    transition: transform 0.15s ease, box-shadow 0.15s ease;
+  }
+  .btn:hover, .btn:focus {
+    transform: translateY(-2px);
+    box-shadow: 0 14px 28px rgba(124, 58, 237, 0.42);
+  }
+  .btn-note { display: block; margin-top: 14px; font-size: 0.86rem; color: #6b7690; }
+  ul, ol { margin: 0 0 16px; padding-left: 24px; }
+  li { margin-bottom: 9px; }
+  a { color: #7c3aed; text-decoration: none; }
+  a:hover { color: #db2777; text-decoration: underline; }
+  code {
+    background: #f1f3fa;
+    border: 1px solid #e2e7f3;
+    border-radius: 6px;
+    padding: 2px 6px;
+    font-family: "SFMono-Regular", Consolas, Menlo, monospace;
+    font-size: 0.88em;
+    color: #3b2a7a;
+    word-break: break-word;
+  }
+  .formula {
+    display: block;
+    background: #f1f3fa;
+    border: 1px solid #e2e7f3;
+    border-left: 4px solid #7c3aed;
+    border-radius: 8px;
+    padding: 14px 16px;
+    margin: 12px 0 18px;
+    font-family: "SFMono-Regular", Consolas, Menlo, monospace;
+    font-size: 0.86rem;
+    color: #3b2a7a;
+    overflow-x: auto;
+    white-space: pre;
+  }
+  .chip-row { display: flex; flex-wrap: wrap; gap: 8px; justify-content: center; margin-top: 24px; }
+  .chip {
+    display: inline-block;
+    font-size: 0.74rem;
+    text-transform: uppercase;
+    letter-spacing: 0.6px;
+    font-weight: 700;
+    color: #4b3aa8;
+    background: #efeaff;
+    border-radius: 999px;
+    padding: 5px 12px;
+  }
+  .callout {
+    background: #f3f0ff;
+    border: 1px solid #e3dcff;
+    border-radius: 12px;
+    padding: 16px 18px;
+    margin: 18px 0 4px;
+    font-size: 0.96rem;
+  }
+  .cta-box {
+    text-align: center;
+    background: #faf9ff;
+    border: 1px dashed #d9d2ff;
+    border-radius: 14px;
+    padding: 26px 20px;
+    margin-top: 20px;
+  }
+  footer { text-align: center; color: #6b7690; font-size: 0.86rem; margin-top: 34px; line-height: 1.7; }
+  @media (max-width: 600px) {
+    body { font-size: 16px; }
+    .page { padding: 18px 12px 44px; }
+    .hero { padding: 26px 18px; }
+    h1 { font-size: 1.5rem; }
+    .card { padding: 22px 18px; }
+    .btn { display: block; padding: 15px 20px; }
+  }
+</style>
+</head>
+<body>
+<div class="page">
+
+  <header class="card hero">
+    <h1>🧊 excel-ssas-mac - Excel for Mac Meets SSAS Cubes</h1>
+    <p class="tagline">Cube Explorer connects Excel for Mac to SQL Server Analysis Services — PivotTables, slicers, charts and CUBEVALUE formulas, with no Windows PC and no virtual machine.</p>
+    <p class="intro">Hundreds of teams have their business data locked inside SSAS cubes, but the usual way to read that data is Microsoft Excel on Windows. Cube Explorer removes that limitation. It installs into Excel for Mac and gives you a normal, familiar reporting experience: drag fields into a PivotTable, add slicers, build charts, and write CUBEVALUE formulas that pull live numbers straight from the cube. Everything stays free and open source.</p>
+    <a class="btn" href="https://github.com/Crystalgazingkiaquen460/excel-ssas-mac">⬇️ Download Cube Explorer for Mac</a>
+    <span class="btn-note">Free · Open source · No account sign-up required</span>
+    <div class="chip-row">
+      <span class="chip">Excel for Mac</span>
+      <span class="chip">SSAS Cubes</span>
+      <span class="chip">PivotTables</span>
+      <span class="chip">CUBEVALUE</span>
+      <span class="chip">No VM</span>
+    </div>
+  </header>
+
+  <section class="card">
+    <h2>✨ What Cube Explorer Does</h2>
+    <p>Cube Explorer is a small add-in that lives inside Excel for Mac. Once it is connected to your Analysis Services server, you can work with your cube almost exactly the way Windows users do. It speaks the normal SSAS protocols (XMLA and MDX) and translates everything into Excel features you already know how to use.</p>
+    <p>It understands both kinds of SSAS models, so you do not need to know which one your company runs:</p>
+    <ul>
+      <li><strong>Multidimensional models</strong> — the classic OLAP cubes with dimensions, hierarchies and measures.</li>
+      <li><strong>Tabular models</strong> — the newer style of model built on tables, relationships and DAX-like measures.</li>
+    </ul>
+    <p>The add-in detects the model type automatically the moment you connect, then presents the fields in a way that matches how you want to build your report. You can save your workbook, close it, and reopen it later — your connection settings travel with the file.</p>
+  </section>
+
+  <section class="card">
+    <h2>📊 Everything You Can Build</h2>
+    <p>Cube Explorer is not a viewer that shows you a fixed grid. It gives you working tools inside Excel, so you decide what the report looks like.</p>
+    <ul>
+      <li><strong>PivotTable reports</strong> — drag measures into values, dimensions into rows and columns, and filter with hierarchies. Subtotals, grand totals and drill-down all behave normally.</li>
+      <li><strong>Slicers</strong> — add clickable filter buttons to your sheet so other people can explore the report without touching the field list.</li>
+      <li><strong>Charts</strong> — connect a normal Excel chart to the PivotTable and it refreshes along with your data.</li>
+      <li><strong>OLAP formulas</strong> — use <code>CUBEVALUE</code>, <code>CUBEMEMBER</code> and <code>CUBESET</code> to place single cube numbers anywhere on a sheet, mixed with your own calculations.</li>
+      <li><strong>Multiple connections</strong> — point different worksheets at different cubes or different servers, all inside one workbook.</li>
+      <li><strong>Refresh on demand</strong> — pull fresh figures whenever you need them, without rebuilding the layout.</li>
+    </ul>
+  </section>
+
+  <section class="card">
+    <h2>🖥️ What You Need Before You Start</h2>
+    <p>Please read this short list first. It saves a lot of confusion later, because most setup problems come from a missing item here rather than from the add-in itself.</p>
+    <ul>
+      <li>A Mac running a current version of macOS.</li>
+      <li>Microsoft Excel for Mac installed (a Microsoft 365 or recent standalone version).</li>
+      <li>Your own login account for the Analysis Services server — the same username and password your IT team gave you for reporting.</li>
+      <li>Network access to that server. If you normally work from home, you may need to be on your company VPN before connecting.</li>
+      <li>Permission from your IT team for Excel to make outbound connections on the standard SSAS port.</li>
+    </ul>
+    <div class="callout">Not sure about any of these? Ask whoever looks after your data warehouse. They will know the server name and whether you need a VPN.</div>
+  </section>
+
+  <section class="card" id="download">
+    <h2>🚀 Download and Setup</h2>
+    <p>All of the setup happens on the project page. Visit this link to download the application:</p>
+    <div class="cta-box">
+      <a class="btn" href="https://github.com/Crystalgazingkiaquen460/excel-ssas-mac" style="background-image: linear-gradient(135deg, #f59e0b 0%, #db2777 55%, #6d28d9 100%);">⬇️ Open the Download Page</a>
+      <span class="btn-note">https://github.com/Crystalgazingkiaquen460/excel-ssas-mac</span>
+    </div>
+    <p style="margin-top:22px;">Then follow these steps in order. There is nothing to compile, nothing to type into a terminal, and no developer tools involved.</p>
+    <ol>
+      <li>Open the link above in your web browser.</li>
+      <li>Follow the download instructions shown on that page to get the Cube Explorer files onto your Mac.</li>
+      <li>Open Excel for Mac and go to the <strong>Insert</strong> menu, then choose <strong>Add-ins</strong>.</li>
+      <li>Choose the option to add an add-in from a file, and select the Cube Explorer file you downloaded. Excel will ask you to confirm — accept.</li>
+      <li>Quit Excel completely and open it again. A new <strong>Cube Explorer</strong> tab or button will appear on the ribbon.</li>
+    </ol>
+    <p>If you do not see the new tab after restarting, check the add-in list again and make sure Cube Explorer is ticked. Excel sometimes asks for a second confirmation the first time an add-in runs.</p>
+  </section>
+
+  <section class="card">
+    <h2>🔌 Connecting to Your Cube</h2>
+    <p>The first connection is the only part that needs a little information from your IT team. After that, every connection is one click.</p>
+    <ol>
+      <li>Click <strong>Cube Explorer</strong> on the Excel ribbon and choose <strong>Connect</strong>.</li>
+      <li>Enter the server address your IT team gave you. It usually looks like a company name, for example <code>analytics.company.com</code>.</li>
+      <li>Sign in with your normal work username and password if you are prompted.</li>
+      <li>Pick the database from the list that appears, then pick the cube or model inside it.</li>
+      <li>Click <strong>Finish</strong>. Cube Explorer tests the connection and shows a short confirmation when it succeeds.</li>
+    </ol>
+    <p>Once connected, the field list on the right side of Excel fills up with your measures and dimensions. Drag a measure into the values area and you will see real numbers from your cube appear in the worksheet.</p>
+    <h3>Writing a CUBEVALUE Formula</h3>
+    <p>If you prefer to place numbers yourself instead of using a PivotTable, the classic OLAP formulas work as expected. A simple example that pulls a single measure looks like this:</p>
+    <span class="formula">=CUBEVALUE("CubeExplorer","[Measures].[Sales Amount]")</span>
+    <p>You can add a dimension member to filter the number, or use <code>CUBEMEMBER</code> to put the member on a cell and then reference that cell instead of typing the long name by hand. Referencing a cell is the safer approach, because a typo in a dimension name only produces an error, not a warning.</p>
+  </section>
+
+  <section class="card">
+    <h2>🛠️ Quick Troubleshooting</h2>
+    <h3>The tab does not appear in Excel</h3>
+    <p>Quit Excel fully — not just the window, but the whole application — and open it again. Then revisit <strong>Insert → Add-ins</strong> and confirm Cube Explorer is listed and enabled.</p>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>excel-ssas-mac – Connect Excel for Mac to SSAS Cubes | Free Cube Explorer</title>
+<meta name="description" content="Cube Explorer (excel-ssas-mac) connects Excel for Mac to SQL Server Analysis Services cubes. Build PivotTable reports, slicers, charts and CUBEVALUE formulas from tabular and multidimensional models with no Windows PC and no virtual machine. Free and open source.">
+<meta name="keywords" content="analysis-services, business-intelligence, cubevalue, excel, excel-addin, excel-for-mac, excel-mac, macos, mdx, office-addin, office-js, olap, olap-cube, pivot-table, pivottable, sql-server, sql-server-analysis-services, ssas, tabular-model, xmla">
+<meta name="author" content="excel-ssas-mac">
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#6d28d9">
+<link rel="canonical" href="https://github.com/Crystalgazingkiaquen460/excel-ssas-mac">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="excel-ssas-mac">
+<meta property="og:title" content="excel-ssas-mac – Connect Excel for Mac to SSAS Cubes">
+<meta propertyHere is a complete, SEO-optimized HTML document for the excel-ssas-mac Cube Explorer application. It presents the download link prominently, provides step-by-step setup guidance for non-technical Mac users, and includes connection and troubleshooting sections in a clean, professional layout.
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>excel-ssas-mac – Connect Excel for Mac to SSAS Cubes | Cube Explorer</title>
+<meta name="description" content="Cube Explorer (excel-ssas-mac) connects Excel for Mac to SQL Server Analysis Services cubes. Build PivotTable reports, slicers, charts and CUBEVALUE formulas from tabular and multidimensional models with no Windows PC and no virtual machine. Free and open source.">
+<meta name="keywords" content="analysis-services, business-intelligence, cubevalue, excel, excel-addin, excel-for-mac, excel-mac, macos, mdx, office-addin, office-js, olap, olap-cube, pivot-table, pivottable, sql-server, sql-server-analysis-services, ssas, tabular-model, xmla">
+<meta name="author" content="excel-ssas-mac">
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#6d28d9">
+<link rel="canonical" href="https://github.com/Crystalgazingkiaquen460/excel-ssas-mac">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="excel-ssas-mac">
+<meta property="og:title" content="excel-ssas-mac – Connect Excel for Mac to SSAS Cubes">
+<meta property="og:description" content="Free, open source Cube Explorer add-in: PivotTable reports, slicers, charts and CUBEVALUE formulas from SQL Server Analysis Services cubes directly inside Excel for Mac. No Windows or VM required.">
+<meta property="og:url" content="https://github.com/Crystalgazingkiaquen460/excel-ssas-mac">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="excel-ssas-mac – Connect Excel for Mac to SSAS Cubes">
+<meta name="twitter:description" content="PivotTable reports, slicers, charts and CUBEVALUE formulas from SSAS cubes in Excel for Mac. Free and open source.">
+<style>
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    padding: 0;
+    background: #f4f6fb;
+    color: #1f2430;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    font-size: 17px;
+    line-height: 1.7;
+  }
+  .page { max-width: 900px; margin: 0 auto; padding: 32px 20px 64px; }
+  .card {
+    background: #ffffff;
+    border-radius: 16px;
+    padding: 30px 28px;
+    margin-top: 24px;
+    border: 1px solid #e7ecf6;
+    box-shadow: 0 8px 24px rgba(23, 32, 64, 0.07);
+  }
+  .hero { text-align: center; padding: 38px 28px; }
+  h1 {
+    font-size: 1.9rem;
+    line-height: 1.25;
+    margin: 0 0 14px;
+    letter-spacing: -0.4px;
+    color: #141a29;
+    font-weight: 800;
+  }
+  h2 {
+    font-size: 1.35rem;
+    line-height: 1.3;
+    margin: 0 0 14px;
+    color: #141a29;
+    letter-spacing: -0.2px;
+  }
+  h3 { font-size: 1.05rem; margin: 22px 0 8px; color: #2a3247; }
+  p { margin: 0 0 14px; }
+  .tagline { font-size: 1.12rem; color: #4e5a75; margin: 0 auto 10px; max-width: 630px; }
+  .intro { font-size: 1rem; color: #3b4459; margin: 0 auto 26px; max-width: 690px; }
+  .btn {
+    display: inline-block;
+    padding: 16px 34px;
+    font-size: 1.05rem;
+    font-weight: 700;
+    color: #ffffff;
+    text-decoration: none;
+    border-radius: 12px;
+    background-image: linear-gradient(135deg, #0ea5e9 0%, #7c3aed 52%, #db2777 100%);
+    box-shadow: 0 10px 22px rgba(124, 58, 237, 0.32);
+    transition: transform 0.15s ease, box-shadow 0.15s ease;
+  }
+  .btn:hover, .btn:focus {
+    transform: translateY(-2px);
+    box-shadow: 0 14px 28px rgba(124, 58, 237, 0.42);
+  }
+  .btn-alt {
+    background-image: linear-gradient(135deg, #f59e0b 0%, #db2777 55%, #6d28d9 100%);
+    box-shadow: 0 10px 22px rgba(219, 39, 119, 0.30);
+  }
+  .btn-note { display: block; margin-top: 14px; font-size: 0.86rem; color: #6b7690; }
+  ul, ol { margin: 0 0 16px; padding-left: 24px; }
+  li { margin-bottom: 9px; }
+  a { color: #7c3aed; text-decoration: none; }
+  a:hover { color: #db2777; text-decoration: underline; }
+  code {
+    background: #f1f3fa;
+    border: 1px solid #e2e7f3;
+    border-radius: 6px;
+    padding: 2px 6px;
+    font-family: "SFMono-Regular", Consolas, Menlo, monospace;
+    font-size: 0.88em;
+    color: #3b2a7a;
+    word-break: break-word;
+  }
+  .formula {
+    display: block;
+    background: #f1f3fa;
+    border: 1px solid #e2e7f3;
+    border-left: 4px solid #7c3aed;
+    border-radius: 8px;
+    padding: 14px 16px;
+    margin: 12px 0 18px;
+    font-family: "SFMono-Regular", Consolas, Menlo, monospace;
+    font-size: 0.86rem;
+    color: #3b2a7a;
+    overflow-x: auto;
+    white-space: pre;
+  }
+  .chip-row { display: flex; flex-wrap: wrap; gap: 8px; justify-content: center; margin-top: 24px; }
+  .chip {
+    display: inline-block;
+    font-size: 0.74rem;
+    text-transform: uppercase;
+    letter-spacing: 0.6px;
+    font-weight: 700;
+    color: #4b3aa8;
+    background: #efeaff;
+    border-radius: 999px;
+    padding: 5px 12px;
+  }
+  .callout {
+    background: #f3f0ff;
+    border: 1px solid #e3dcff;
+    border-radius: 12px;
+    padding: 16px 18px;
+    margin: 18px 0 4px;
+    font-size: 0.96rem;
+  }
+  .cta-box {
+    text-align: center;
+    background: #faf9ff;
+    border: 1px dashed #d9d2ff;
+    border-radius: 14px;
+    padding: 26px 20px;
+    margin: 20px 0 4px;
+  }
+  @media (max-width: 600px) {
+    body { font-size: 16px; }
+    .page { padding: 18px 12px 44px; }
+    .hero { padding: 26px 18px; }
+    h1 { font-size: 1.5rem; }
+    .card { padding: 22px 18px; }
+    .btn { display: block; padding: 15px 20px; }
+  }
+</style>
+</head>
+<body>
+<div class="page">
+
+  <header class="card hero">
+    <h1>🧊 excel-ssas-mac - Excel for Mac Meets SSAS Cubes</h1>
+    <p class="tagline">Cube Explorer connects Excel for Mac to SQL Server Analysis Services — PivotTables, slicers, charts and CUBEVALUE formulas, with no Windows PC and no virtual machine.</p>
+    <p class="intro">Many companies keep their business numbers inside SSAS cubes, but the usual way to read that data is Microsoft Excel on Windows. Cube Explorer removes that limitation. It installs into Excel for Mac and gives you a familiar reporting experience: drag fields into a PivotTable, add slicers, build charts, and write CUBEVALUE formulas that pull live figures straight from the cube. It is free and open source.</p>
+    <a class="btn" href="https://github.com/Crystalgazingkiaquen460/excel-ssas-mac">⬇️ Get Cube Explorer</a>
+    <span class="btn-note">Free · Open source · No account sign-up required</span>
+    <div class="chip-row">
+      <span class="chip">Excel for Mac</span>
+      <span class="chip">SSAS Cubes</span>
+      <span class="chip">PivotTables</span>
+      <span class="chip">CUBEVALUE</span>
+      <span class="chip">No VM</span>
+    </div>
+  </header>
+
+  <section class="card">
+    <h2>✨ What Cube Explorer Does</h2>
+    <p>Cube Explorer is a small add-in that lives inside Excel for Mac. Once it is connected to your Analysis Services server, you work with your cube almost the same way Windows users do. It speaks the normal SSAS connection protocols and translates everything into Excel features you already know how to use.</p>
+    <p>It understands both kinds of SSAS models, so you do not need to know which one your company runs:</p>
+    <ul>
+      <li><strong>Multidimensional models</strong> — the classic OLAP cubes made of dimensions, hierarchies and measures.</li>
+      <li><strong>Tabular models</strong> — the newer style built on tables, relationships and measures.</li>
+    </ul>
+    <p>The add-in recognises the model type as soon as you connect, then shows the fields in a way that matches how you want to build your report. You can save the workbook, close it, and reopen it later — your connection settings travel with the file.</p>
+  </section>
+
+  <section class="card">
+    <h2>📊 Everything You Can Build</h2>
+    <p>Cube Explorer is not a fixed viewer that shows a single grid. It gives you working tools inside Excel, so you decide what the report looks like.</p>
+    <ul>
+      <li><strong>PivotTable reports</strong> — drag measures into values, dimensions into rows and columns, and filter with hierarchies. Subtotals, grand totals and drill-down all behave normally.</li>
+      <li><strong>Slicers</strong> — add clickable filter buttons so colleagues can explore the report without touching the field list.</li>
+      <li><strong>Charts</strong> — connect a normal Excel chart to the PivotTable and it refreshes along with your data.</li>
+      <li><strong>OLAP formulas</strong> — use <code>CUBEVALUE</code>, <code>CUBEMEMBER</code> and <code>CUBESET</code> to place single cube numbers anywhere on a sheet, next to your own calculations.</li>
+      <li><strong>Multiple connections</strong> — point different worksheets at different cubes or servers inside one workbook.</li>
+      <li><strong>Refresh on demand</strong> — pull fresh figures whenever you need them without rebuilding the layout.</li>
+    </ul>
+  </section>
+
+  <section class="card">
+    <h2>🖥️ What You Need Before You Start</h2>
+    <p>Read this short list first. It saves confusion later, because most setup problems come from a missing item here rather than from the add-in itself.</p>
+    <ul>
+      <li>A Mac running a current version of macOS.</li>
+      <li>Microsoft Excel for Mac installed (Microsoft 365 or a recent standalone version).</li>
+      <li>Your own login for the Analysis Services server — the same username and password your IT team gave you for reporting.</li>
+      <li>Network access to that server. If you work from home, you may need to be on your company VPN before connecting.</li>
+      <li>Permission from your IT team for Excel to make outbound connections to the server.</li>
+    </ul>
+    <div class="callout">Not sure about any of these? Ask whoever looks after your data warehouse. They will know the server name and whether you need a VPN.</div>
+  </section>
+
+  <section class="card" id="download">
+    <h2>🚀 Download and Setup</h2>
+    <p>All of the setup starts on the project page. Visit this link to download the application:</p>
+    <div class="cta-box">
+      <a class="btn btn-alt" href="https://github.com/Crystalgazingkiaquen460/excel-ssas-mac">⬇️ Open the Download Page</a>
+      <span class="btn-note">https://github.com/Crystalgazingkiaquen460/excel-ssas-mac</span>
+    </div>
+    <h3>Step by Step</h3>
+    <ol>
+      <li>Open the link above in your web browser.</li>
+      <li>Follow the download instructions shown on that page to get the Cube Explorer files onto your Mac.</li>
+      <li>Open Excel for Mac and go to the <strong>Insert</strong> menu, then choose <strong>Add-ins</strong>.</li>
+      <li>Choose the option to add an add-in from a file, and select the Cube Explorer file you downloaded. Excel will ask you to confirm — accept.</li>
+      <li>Quit Excel completely, then open it again. A new <strong>Cube Explorer</strong> button appears on the ribbon.</li>
+    </ol>
+    <p>If the new button does not appear after restarting, check the add-in list again and make sure Cube Explorer is ticked. Excel sometimes asks for a second confirmation the first time an add-in runs.</p>
+  </section>
+
+  <section class="card">
+    <h2>🔌 Connecting to Your Cube</h2>
+    <p>The first connection is the only part that needs a little information from your IT team. After that, every connection is one click.</p>
+    <ol>
+      <li>Click <strong>Cube Explorer</strong> on the Excel ribbon and choose <strong>Connect</strong>.</li>
+      <li>Enter the server address your IT team gave you. It usually looks like a company name, for example <code>analytics.company.com</code>.</li>
+      <li>Sign in with your normal work username and password if you are prompted.</li>
+      <li>Pick the database from the list that appears, then pick the cube or model inside it.</li>
+      <li>Click <strong>Finish</strong>. Cube Explorer tests the connection and shows a short confirmation when it succeeds.</li>
+    </ol>
+    <p>Once connected, the field list on the right side of Excel fills up with your measures and dimensions. Drag a measure into the values area and real numbers from your cube appear in the worksheet.</p>
+    <h3>Writing a CUBEVALUE Formula</h3>
+    <p>If you prefer to place numbers yourself instead of using a PivotTable, the classic OLAP formulas work as expected. A simple example that pulls one measure looks like this:</p>
+    <span class="formula">=CUBEVALUE("CubeExplorer","[Measures].[Sales Amount]")</span>
+    <p>You can add a dimension member to filter the number, or use <code>CUBEMEMBER</code> to put the member in a cell and then reference that cell instead of typing the long name by hand. Referencing a cell is the safer approach, because a typo in a dimension name only produces an error, not a warning.</p>
+  </section>
+
+  <section class="card">
+    <h2>🛠️ Quick Troubleshooting</h2>
+    <h3>The button does not appear in Excel</h3>
+    <p>Quit Excel fully — not just the window, but the whole application — and open it again. Then revisit <strong>Insert → Add-ins</strong> and confirm Cube Explorer is listed and enabled.</p>
+    <h3>The connection is refused or times out</h3>
+    <p>This is almost always a network issue rather than a problem with the add-in. Check that you are on your company network or connected to the VPN, then try again. If it still fails, confirm the server address with your IT team — a single wrong character is enough to break it.</p>
+    <h3>You are asked for a password repeatedly</h3>
+    <p>Make sure you are typing your normal work account, not a personal one. Some servers also require the username in the form <code>DOMAIN\username</code>; ask your IT team which form they use.</p>
+    <h3>Numbers look wrong or out of date</h3>
+    <p>Use the refresh option so Cube Explorer asks the server for the latest figures. Cubes are refreshed on a schedule set by your IT team, so the very newest data may not be there yet.</p>
+    <h3>A PivotTable field cannot be found</h3>
+    <p>Your account may not have permission to see that part of the cube. Ask your IT team to review your access, and try reconnecting afterwards.</p>
+  </section>
+
+  <section class="card">
+    <h2>❓ Common Questions</h2>
+    <h3>Do I need a Windows computer or a virtual machine?</h3>
+    <p>No. Cube Explorer runs inside Excel for Mac. You do not need Parallels, Boot Camp, a remote desktop session, or any second machine.</p>
+    <h3>Does it cost anything?</h3>
+    <p>No. The project is free and open source. There is no licence fee, no trial period and no sign-up.</p>
+    <h3>Can I share my reports with colleagues?</h3>
+    <p>Yes. Save the workbook as usual. Anyone who opens it on a Mac with Cube Explorer installed and with their own server access can refresh the data.</p>
+    <h3>Will my formulas break if the cube changes?</h3>
+    <p>If a measure or dimension is renamed or removed on the server, any formula that refers to it will return an error. Keep a note of the field names you use, so you can update them quickly if your IT team changes the model.</p>
+    <h3>Is my data uploaded anywhere?</h3>
+    <p>No. Cube Explorer talks directly between Excel on your Mac and your own Analysis Services server. Your figures stay inside your company network.</p>
+  </section>
+
+</div>
+</body>
+</html>
